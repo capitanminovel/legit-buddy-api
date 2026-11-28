@@ -1036,23 +1036,6 @@
       "aphrodisiac": 3
     }
   },
-  "e019a1dcc69b": {
-    "lineage": "Chem Dog Funk x Auto Varin Lime Sour (Campfire Cannabis)",
-    "therapeutic": "Stress relief, muscle tension, anxiety, mild pain management, mood elevation, fatigue",
-    "negative": "Dry mouth, dry eyes, potential paranoia at high doses, couch-lock with heavy consumption, not recommended for low-tolerance users",
-    "aroma": "An intensely pungent, barnyard-funk nose hits first with deep diesel fuel and burned rubber, giving way to a sharp, sour citrus bite reminiscent of lime zest cutting through layers of damp earth and chemical gas. The overall bouquet is bold, complex, and unrelenting — a true nod to its Chemdog heritage.",
-    "misc": "Bred by Campfire Cannabis, Barnyard High Test pulls its gassy, chemically funky character from the legendary Chemdog lineage while the Auto Varin Lime Sour parentage contributes a tart citrus sharpness and likely contributes to its broad cannabinoid spectrum. At 22% THC, this is a potent option best reserved for experienced consumers, making it ideal as an evening or late-afternoon strain when deep relaxation and euphoric unbothering are the goal. Buds are expected to be dense and resinous with a frosty trichome coat, reflecting its high cannabinoid content and robust terpene profile dominated by the earthy-sedating Myrcene, mood-lifting Limonene, and spicy-peppery Caryophyllene.",
-    "mood_ratings": {
-      "wind_down": 6,
-      "anxiety_relief": 4,
-      "lift_up": 4,
-      "get_creative": 2,
-      "get_social": 4,
-      "pain_body": 6,
-      "just_happy": 5,
-      "aphrodisiac": 5
-    }
-  },
   "544546f4af9b": {
     "lineage": "Tropicana Cookies x Cherry Cookies (Tropicana Cookies = Girl Scout Cookies x Tangie; Cherry Cookies = Girl Scout Cookies x Cherry Pie) — developed within the Cookies Fam genetic ecosystem",
     "therapeutic": "Stress relief, mood elevation, mild anxiety management, fatigue, depression, creative blocks, mild pain relief",
@@ -5232,6 +5215,23 @@
       "get_social": 3,
       "pain_body": 6,
       "just_happy": 6,
+      "aphrodisiac": 5
+    }
+  },
+  "sw387800": {
+    "lineage": "Chem Dog Funk x Auto Varin Lime Sour (Campfire Cannabis)",
+    "therapeutic": "Stress relief, muscle tension, anxiety, mild pain management, mood elevation, fatigue",
+    "negative": "Dry mouth, dry eyes, potential paranoia at high doses, couch-lock with heavy consumption, not recommended for low-tolerance users",
+    "aroma": "An intensely pungent, barnyard-funk nose hits first with deep diesel fuel and burned rubber, giving way to a sharp, sour citrus bite reminiscent of lime zest cutting through layers of damp earth and chemical gas. The overall bouquet is bold, complex, and unrelenting — a true nod to its Chemdog heritage.",
+    "misc": "Bred by Campfire Cannabis, Barnyard High Test pulls its gassy, chemically funky character from the legendary Chemdog lineage while the Auto Varin Lime Sour parentage contributes a tart citrus sharpness and likely contributes to its broad cannabinoid spectrum. At 22% THC, this is a potent option best reserved for experienced consumers, making it ideal as an evening or late-afternoon strain when deep relaxation and euphoric unbothering are the goal. Buds are expected to be dense and resinous with a frosty trichome coat, reflecting its high cannabinoid content and robust terpene profile dominated by the earthy-sedating Myrcene, mood-lifting Limonene, and spicy-peppery Caryophyllene.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 4,
+      "lift_up": 4,
+      "get_creative": 2,
+      "get_social": 4,
+      "pain_body": 6,
+      "just_happy": 5,
       "aphrodisiac": 5
     }
   }
