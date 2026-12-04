@@ -5438,5 +5438,22 @@
       "just_happy": 3,
       "aphrodisiac": 3
     }
+  },
+  "sw657535": {
+    "lineage": "Pineapple Express is a sativa-dominant hybrid cross of Trainwreck x Hawaiian, popularized by Barney's Farm and further brought into mainstream culture via the 2008 film of the same name. As an edible product, the 'strain' designation is primarily used for flavoring and effect marketing rather than direct flower genetics.",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, creative block, mild pain relief",
+    "negative": "Overconsumption risk due to high per-package dose (200mg total), delayed onset typical of edibles (30–90 min), dry mouth, anxiety or paranoia at high doses, impaired coordination, not recommended for new or low-tolerance users",
+    "aroma": "This gummy carries a bright, tropical sweetness reminiscent of fresh pineapple chunks and mango, with a subtle citrus-forward finish that evokes the classic Pineapple Express flavor profile. The candy format delivers a clean, fruity scent without the earthy cannabis undertone found in flower.",
+    "misc": "Each brick contains 10mg THC, making individual servings easy to dose and control — beginners should start with one brick (10mg) and wait at least 90 minutes before redosing. The 200mg total package is a high-dose product best suited for experienced consumers with established tolerance. The THC percentage listed (190.5%) reflects a data entry error and should be interpreted as 200mg per package, not a percentage by weight — always refer to mg dosing for edibles.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "anxiety_relief": 5,
+      "lift_up": 7,
+      "get_creative": 6,
+      "get_social": 7,
+      "pain_body": 4,
+      "just_happy": 7,
+      "aphrodisiac": 5
+    }
   }
 }
