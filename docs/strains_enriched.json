@@ -5625,5 +5625,73 @@
       "just_happy": 3,
       "aphrodisiac": 2
     }
+  },
+  "sw658237": {
+    "lineage": "Mandarin Sunset x Girl Scout Cookies (GSC) — bred by Ethos Genetics. Mandarin Sunset is itself a cross of Orange Skunk x Herijuana, bringing warm citrus and sedating indica depth, while GSC (Forum Cut) contributes sweet earthiness, potency, and euphoric cerebral lift.",
+    "therapeutic": "Stress relief, anxiety management, depression, creative blocks, fatigue, mild chronic pain, appetite stimulation, focus disorders (ADD/ADHD)",
+    "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at higher doses, possible dizziness in low-tolerance users; overconsumption may cause slight mental fog or headache",
+    "aroma": "Mandarin Cookies opens with a bright, zesty burst of mandarin orange and lemon peel layered over a warm, doughy cookie sweetness — think fresh citrus rind on a spiced shortbread. As the buds are broken apart, deeper notes of earthy herbs, subtle black pepper (from caryophyllene), and a faint hoppy musk (from humulene) emerge beneath the citrus top notes.",
+    "misc": "Bred by Ethos Genetics, Mandarin Cookies has become a well-regarded cultivar in the craft cannabis community for its balanced sativa-leaning experience and complex terpene profile. Typical THC ranges across phenotypes fall between 20–28%, making Valhalla's 15.5% a milder, more accessible expression well-suited for daytime and novice users. Buds tend to be dense and medium-sized with vivid green coloration, burnt orange pistils, and a generous frosting of trichomes that hints at its GSC heritage; best consumed in the morning or early afternoon for productivity-oriented sessions.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 4,
+      "lift_up": 2,
+      "get_creative": 2,
+      "get_social": 2,
+      "pain_body": 6,
+      "just_happy": 3,
+      "aphrodisiac": 3
+    }
+  },
+  "sw650459": {
+    "lineage": "(Greenfire OG x Grape Pie) x Gorilla Diesel #3 (Minny Grown Cannabis) — Greenfire OG brings OG Kush-derived fuel and earth; Grape Pie contributes Cherry Pie x Grape Stomper sweetness; Gorilla Diesel #3 adds Gorilla Glue #4 x Diesel potency and sour chemical punch",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, depression, lack of focus, mild pain management",
+    "negative": "Dry mouth, dry eyes, possible anxiety or racing thoughts at higher doses due to energetic cerebral profile, mild paranoia in THC-sensitive users",
+    "aroma": "Cosmic Crunch opens with a bright burst of grape candy and sour berry, layered over a piney, fuel-kissed earthiness that lingers on the exhale. A subtle floral note from linalool softens the diesel edge, giving the overall aroma a sweet-tart complexity reminiscent of grape soda with a gasoline finish.",
+    "misc": "Developed by Minny Grown Cannabis, a Minnesota-based cultivator known for regionally crafted genetics with consistent terpene expression. At 19.8% THC this hybrid leans sativa-dominant in effect despite its balanced lineage, making it best suited for daytime or early evening use when creativity, socialization, or active tasks are on the agenda. Expect dense, frosty buds with purple hues inherited from Grape Pie ancestry, coated in a generous layer of trichomes with orange pistils throughout.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 5,
+      "get_creative": 6,
+      "get_social": 4,
+      "pain_body": 6,
+      "just_happy": 7,
+      "aphrodisiac": 6
+    }
+  },
+  "sw650502": {
+    "lineage": "Grape Pie #12 x Gorilla Diesel #12 (Minny Grown Cannabis); Grape Pie is derived from Cherry Pie x Grape Stomper, while Gorilla Diesel blends Gorilla Glue #4 with Chemdawg-influenced Diesel genetics",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, mood elevation, fatigue, depression",
+    "negative": "Dry mouth, dry eyes, possible mild paranoia or anxiety at higher doses, lightheadedness in novice consumers",
+    "aroma": "A vibrant burst of zesty citrus and tropical fruit opens the nose, underscored by a creamy, grape-forward sweetness with subtle floral hints from linalool and a crisp piney brightness that keeps the profile fresh and lively.",
+    "misc": "Citronella is a Minnesota-bred sativa-leaning hybrid from Minny Grown Cannabis, showcasing regionally developed proprietary phenotypes selected for both potency and terpene expression. At 21% THC, it delivers a well-rounded euphoric and body-relaxing experience that makes it well-suited for afternoon or early evening use when creativity and relaxation are equally desired. Buds typically present with a dense, frosty structure reflecting its Gorilla Glue lineage, decorated with amber pistils and a heavy trichome coating that hints at its potency and rich terpene profile.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 5,
+      "get_creative": 6,
+      "get_social": 4,
+      "pain_body": 3,
+      "just_happy": 7,
+      "aphrodisiac": 5
+    }
+  },
+  "sw649380": {
+    "lineage": "Black Cherry Punch × Tropicana Cookies — Black Cherry Punch is a cross of Purple Punch × Black Cherry Pie; Tropicana Cookies is a cross of Girl Scout Cookies × Tangie. Super Boof was popularized by Blockhead Buds and later spread widely through the California market.",
+    "therapeutic": "Stress relief, anxiety reduction, mild depression, creative blocks, fatigue, mild pain, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, occasional mild paranoia at higher doses, lightheadedness for novice consumers",
+    "aroma": "Super Boof opens with a vivid burst of grapefruit and tangerine zest layered over ripe black cherry and mixed berry sweetness, grounded by a subtle earthy musk. As the nugs are broken apart, a creamy, almost floral undertone emerges from the linalool, rounding out the bright citrus-fruit bouquet with elegant complexity.",
+    "misc": "Super Boof gained significant traction in the California and Pacific Northwest markets around 2021–2023, celebrated for its visually striking dense buds coated in amber trichomes with vivid orange pistils and deep purple-green hues inherited from its Purple Punch ancestry. At 20% THC it sits in a approachable mid-to-upper range, making it well-suited for intermediate consumers seeking a balanced, functional high without overwhelming sedation. Best enjoyed in the late afternoon or early evening, it transitions smoothly from creative, focused energy into a gentle, giggly relaxation — ideal for social settings or creative projects.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 5,
+      "get_creative": 2,
+      "get_social": 4,
+      "pain_body": 7,
+      "just_happy": 7,
+      "aphrodisiac": 6
+    }
   }
 }
