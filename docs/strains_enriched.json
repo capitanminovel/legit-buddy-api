@@ -5727,5 +5727,56 @@
       "just_happy": 5,
       "aphrodisiac": 5
     }
+  },
+  "sw623754": {
+    "lineage": "Purple Thai x Unknown Hybrid (Campfire Cannabis / exact breeder unconfirmed)",
+    "therapeutic": "Stress relief, depression, fatigue, mild anxiety, lack of focus, appetite stimulation, mood elevation",
+    "negative": "Dry mouth, dry eyes, possible mild paranoia or racing thoughts at higher doses, slight dizziness in low-tolerance consumers",
+    "aroma": "Bangkok Purple opens with a burst of zesty tropical citrus and ripe blueberry, underpinned by a warm, spicy-floral backbone reminiscent of fresh lavender and cracked black pepper. As it opens up, subtle earthy sweetness and a faint herbal brightness from the Ocimene and Terpinolene round out the bouquet with a clean, almost perfumed finish.",
+    "misc": "Bangkok Purple is a sativa-leaning hybrid rooted in the legendary Purple Thai landrace lineage, known for producing vibrant purple-hued flowers even in controlled grows. At 20.2% THC with a terpene stack of Limonene, Caryophyllene, Ocimene, and Terpinolene, this strain skews energizing and mood-brightening, making it best suited for morning or early afternoon use. Dense olive-green buds with deep purple undertones and heavy trichome coverage make this a visually striking pre-roll, well-suited for creative consumers, social settings, or productivity-focused sessions.",
+    "mood_ratings": {
+      "wind_down": 3,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 4,
+      "get_social": 7,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 6
+    }
+  },
+  "sw669503": {
+    "lineage": "Grape Pie x Cookies and Cream (Cannarado Genetics x Exotic Genetix collaboration lineage); Grape Pie is a cross of Cherry Pie x Grape Stomper, while Cookies and Cream is a cross of Starfighter x Girl Scout Cookies phenotype",
+    "therapeutic": "Stress relief, anxiety reduction, mild depression, creative blocks, appetite stimulation, mild pain management, social anxiety",
+    "negative": "Dry mouth, dry eyes, possible paranoia at high doses, mild dizziness for low-tolerance users, may cause overconsumption due to smooth smoke and pleasant flavor profile",
+    "aroma": "The aroma opens with a lush wave of sweet concord grape and ripe cherry, underpinned by a rich vanilla cream base reminiscent of a dessert bakery. Subtle earthy spice and floral undertones from linalool and caryophyllene add depth and complexity to an otherwise candy-forward nose.",
+    "misc": "Grapes N Cream draws its genetics from two well-regarded lineages popularized by Cannarado and Exotic Genetix, making it a true craft-tier dessert hybrid. At 21.7% THC with a terpene stack of linalool, limonene, caryophyllene, and humulene, this strain is best suited for late afternoon or early evening use when creativity and socializing are desired before winding down. Campfire Cannabis presents this as a pre-roll featuring oversized neon-green buds with amber undertones, thick orange pistils, and a golden trichome frost that signals both potency and quality — ideal for experienced consumers seeking a flavorful, well-rounded hybrid experience.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 5,
+      "get_creative": 2,
+      "get_social": 4,
+      "pain_body": 6,
+      "just_happy": 7,
+      "aphrodisiac": 6
+    }
+  },
+  "sw665755": {
+    "lineage": "Hawaiian landrace sativa (origin: Maui, Hawaii); believed to be a pure or near-pure Hawaiian sativa landrace that gained widespread popularity in the 1970s. Some phenotypes have been crossed with other sativas over decades of cultivation, but the original Maui Wowie is considered a landrace variety with no formal breeder attribution — widely preserved and distributed through the broader cannabis community.",
+    "therapeutic": "Stress relief, depression, fatigue, mild anxiety, mood elevation, lack of appetite, creative blocks, ADHD symptom management",
+    "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at high doses (especially with 86.6% THC distillate), dizziness in low-tolerance users, potential for racing thoughts — start with very small puffs due to high THC concentration",
+    "aroma": "Maui Wowie bursts with a sun-drenched bouquet of ripe pineapple and tangy citrus zest layered over a fresh, resinous pine backbone with a subtle whisper of damp earth and tropical flowers. The overall scent profile is bright, clean, and unmistakably tropical — reminiscent of a Hawaiian breeze rolling through a fruit orchard.",
+    "misc": "Maui Wowie is one of the most iconic and historically significant strains in cannabis culture, rising to fame in the 1970s as a prized Hawaiian export known for its unusually smooth and functional high. Natural THC levels in flower typically range from 13–20%, making this 86.6% distillate significantly more potent than the classic experience — new and moderate consumers should microdose accordingly. Best consumed in the morning or early afternoon, this strain is ideal for creative work, outdoor activities, social settings, or any situation where clear-headed energy and good vibes are the goal.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 4,
+      "lift_up": 2,
+      "get_creative": 6,
+      "get_social": 2,
+      "pain_body": 5,
+      "just_happy": 3,
+      "aphrodisiac": 3
+    }
   }
 }
