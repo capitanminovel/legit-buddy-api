@@ -5948,5 +5948,39 @@
       "just_happy": 4,
       "aphrodisiac": 5
     }
+  },
+  "sw670116": {
+    "lineage": "Acapulco Gold (Mexican landrace, Guerrero/Acapulco region) x AK-47 (Colombian x Mexican x Thai x Afghan, Serious Seeds) x Green Crack (Skunk #1 phenotype, popularized by Snoop Dogg/Cecil C)",
+    "therapeutic": "Depression, fatigue, chronic stress, ADD/ADHD, mild pain, appetite stimulation, mood disorders",
+    "negative": "Dry mouth, dry eyes, anxiety or paranoia at high doses, rapid heart rate, not recommended for novice users or those sensitive to high-THC sativas",
+    "aroma": "A bold and complex bouquet of earthy tobacco and spiced golden fruit from the Acapulco Gold base, layered with sharp citrus and mango sweetness from Green Crack, underscored by a pungent, slightly skunky diesel note courtesy of AK-47. The live resin extraction preserves the full terpene spectrum, making the aroma particularly fresh, vibrant, and true-to-plant.",
+    "misc": "This triple sativa cross is a powerhouse combination drawing from legendary genetics across three decades of cannabis breeding — combining Acapulco Gold's classic euphoric cerebral elevation, AK-47's sustained buzzing potency, and Green Crack's sharp energizing focus. At 68.2% THC in live resin form, this product is best suited for experienced consumers seeking strong daytime or creative-use effects; beginners should start with minimal puffs. The live resin format preserves volatile terpenes lost in distillate processing, delivering a more nuanced and flavorful vapor experience that closely mirrors the original plant's character.",
+    "mood_ratings": {
+      "wind_down": 3,
+      "anxiety_relief": 3,
+      "lift_up": 8,
+      "get_creative": 7,
+      "get_social": 7,
+      "pain_body": 4,
+      "just_happy": 7,
+      "aphrodisiac": 5
+    }
+  },
+  "sw670119": {
+    "lineage": "Garlic Budder x Berry Bomb — Garlic Budder is a cross of GMO (Garlic Cookies) x Peanut Butter Breath, while Berry Bomb is a cross of Blueberry x Bomb #1 (Bomb Seeds); this hybrid cross combines savory, funky indica genetics with sweet, berry-forward bomb lineage",
+    "therapeutic": "Chronic pain, muscle tension, insomnia, anxiety, appetite stimulation, stress relief, nausea",
+    "negative": "Dry mouth, dry eyes, heavy couch-lock, sedation (not recommended for daytime use), potential paranoia at high doses for THC-sensitive users, dizziness",
+    "aroma": "An intensely complex blend of pungent roasted garlic and savory umami funk from the Garlic Budder side, mellowed by a wave of sweet blueberry and mixed berry sweetness from the Berry Bomb lineage. The finish carries earthy, creamy, and slightly floral undertones, creating a surprisingly harmonious sweet-savory aromatic profile.",
+    "misc": "This live resin vape from d'Ope Cannabis is produced using fresh-frozen plant material to preserve the full terpene spectrum, delivering a more authentic and flavorful experience than traditional extracts. At 72.5% THC, this is a potent product best suited for experienced consumers, recommended strictly for evening or nighttime use given its heavy indica character. The Garlic Budder x Berry Bomb cross is a relatively boutique combination that leans into the trending GMO/savory-funk category while balancing approachability with the berry sweetness, making it a standout choice for indica lovers seeking deep relaxation and full-body relief.",
+    "mood_ratings": {
+      "wind_down": 8,
+      "anxiety_relief": 7,
+      "lift_up": 3,
+      "get_creative": 3,
+      "get_social": 3,
+      "pain_body": 8,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   }
 }
