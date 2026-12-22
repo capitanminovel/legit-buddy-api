@@ -6101,5 +6101,73 @@
       "just_happy": 5,
       "aphrodisiac": 3
     }
+  },
+  "sw674830": {
+    "lineage": "Banana Punch GMO #2 x Sour Tangie — Banana Punch GMO #2 is a cross of Banana Punch (Banana OG x Purple Punch) and GMO (Girl Scout Cookies x Chemdawg), while Sour Tangie is a cross of East Coast Sour Diesel x Tangie (DNA Genetics); cultivated by Minny Grown Cannabis (Minnesota)",
+    "therapeutic": "Stress relief, anxiety reduction, mild depression, mental fatigue, creative blocks, mild pain management",
+    "negative": "Dry mouth, dry eyes, possible mild paranoia or racing thoughts at higher doses for THC-sensitive users, may cause drowsiness in some individuals despite uplifting terpene profile",
+    "aroma": "An intoxicating burst of ripe apricot and tangy citrus greets the nose first, quickly giving way to a sharp diesel and pungent garlic funk courtesy of the GMO heritage, with an earthy, sour chemical undertone that lingers and deepens as the buds are broken apart.",
+    "misc": "Grown by Minny Grown Cannabis, a Minnesota-based cultivator known for craft-quality, locally produced flower. At 22.6% THC with a terpene profile dominated by Limonene, Caryophyllene, and Terpinolene, this hybrid leans toward a balanced head-and-body experience, making it suitable for daytime to early evening use. Buds are typically dense with resinous trichome coverage, showing green and purple hues reflecting its Purple Punch and GMO ancestry; best suited for consumers seeking creative focus paired with stress relief without full sedation.",
+    "mood_ratings": {
+      "wind_down": 3,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 4,
+      "get_social": 7,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 6
+    }
+  },
+  "sw678228": {
+    "lineage": "Blue Dream x Blueberry Skunk x Ancient Haze (Float brand proprietary blend; Blue Dream itself is Blueberry x Haze, originating from the Santa Cruz, CA breeding community)",
+    "therapeutic": "Stress relief, anxiety, depression, mild pain, fatigue, creative blocks, mood disorders",
+    "negative": "Dry mouth, dry eyes, possible anxiety or paranoia at high doses due to 31.2% THC, mild dizziness in low-tolerance users, potential overconsumption risk in pre-roll format",
+    "aroma": "A rich, sweet blueberry bouquet opens the nose first, layered beneath with damp earth and skunky funk that grounds the fruitiness in something rawer and more complex. Floral and herbal undertones — hints of lavender and pine — weave through the backend, giving the overall scent profile a garden-meets-forest depth.",
+    "misc": "Glue Dream is a Float brand creation combining the beloved sativa-leaning Blue Dream with the funky Blueberry Skunk and terpene-rich Ancient Haze, resulting in a well-rounded indica-leaning hybrid that skews functional rather than sedating. At 31.2% THC this is a high-potency offering best suited for experienced consumers — novices should approach with caution, taking one or two puffs and waiting before continuing. Best consumed in the afternoon or early evening when creativity and focus are desired alongside physical ease, making it suitable for social settings, artistic pursuits, or unwinding after work without full couch-lock.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 5,
+      "get_creative": 6,
+      "get_social": 4,
+      "pain_body": 6,
+      "just_happy": 7,
+      "aphrodisiac": 5
+    }
+  },
+  "sw674822": {
+    "lineage": "Purple Urkle × Big Bud (Ken Estes / Grand Daddy Purp Collective, popularized in San Francisco Bay Area, ~2003)",
+    "therapeutic": "Chronic pain, insomnia, muscle spasms, stress, anxiety, appetite stimulation, nausea relief",
+    "negative": "Dry mouth, dry eyes, dizziness at high doses, pronounced couch-lock, sedation may impair productivity, overconsumption may cause paranoia in THC-sensitive users — especially notable at 85.9% distillate concentration",
+    "aroma": "Rich, deeply sweet grape and berry notes reminiscent of fresh concord grapes and berry jam, underscored by earthy pine and subtle floral undertones. The fragrance is lush and candied with a slight musty, hashy depth that lingers on the exhale.",
+    "misc": "Granddaddy Purple (GDP) is one of the most iconic indica-leaning hybrids in West Coast cannabis history, bred by Ken Estes and widely recognized for its deep purple hues, frosty trichome coverage, and oversized Big Bud-influenced flower structure. As a Minny Grown distillate at 85.9% THC, this is a highly potent product best suited for experienced consumers; new users should approach with extreme caution and start with minimal puffs. Best consumed in the evening or nighttime hours given its heavily sedating, full-body relaxation profile that makes it ideal for unwinding before sleep.",
+    "mood_ratings": {
+      "wind_down": 9,
+      "anxiety_relief": 7,
+      "lift_up": 2,
+      "get_creative": 3,
+      "get_social": 2,
+      "pain_body": 8,
+      "just_happy": 5,
+      "aphrodisiac": 3
+    }
+  },
+  "sw674823": {
+    "lineage": "Blueberry (DJ Short) × Haze (Original Haze / Santa Cruz Haze lineage)",
+    "therapeutic": "Depression, anxiety, chronic stress, fatigue, mild pain, PTSD, appetite stimulation, creative blocks",
+    "negative": "Dry mouth, dry eyes, possible anxiety or paranoia at high doses (especially notable at 86.3% THC distillate), dizziness for novice users, mild headache if overconsumed",
+    "aroma": "A lush wave of sweet blueberry and ripe berry fruit opens first, followed by a soft floral earthiness from linalool and bisabolol, then grounded by a subtle piney, herbal backbone with a faint spiced wood finish from caryophyllene and humulene. The overall aromatic profile is bright, inviting, and gently complex.",
+    "misc": "Blue Dream was popularized by breeders in the Santa Cruz, California scene in the mid-2000s and became one of the best-selling strains in the US for over a decade. In its flower form, typical THC ranges from 17–25%, making this 86.3% distillate a significantly concentrated format suited for experienced consumers — newcomers should take single small puffs and wait before redosing. As a sativa-leaning hybrid, it is best used during daytime or early afternoon for creative work, social activity, or mood elevation, and Minny Grown's distillate preserves a rich terpene blend that helps round out the experience beyond raw THC potency.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 4,
+      "lift_up": 4,
+      "get_creative": 6,
+      "get_social": 3,
+      "pain_body": 6,
+      "just_happy": 4,
+      "aphrodisiac": 5
+    }
   }
 }
