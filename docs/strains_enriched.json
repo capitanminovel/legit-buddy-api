@@ -6050,5 +6050,56 @@
       "just_happy": 6,
       "aphrodisiac": 5
     }
+  },
+  "sw668921": {
+    "lineage": "Live Rosin derived from whole-plant fresh-frozen cannabis (hybrid cultivar); specific genetic lineage undisclosed by Shenanigans, but the 'Mixed Berry' flavor profile suggests influence from berry-forward strains such as Blueberry, Strawberry Cough, or similar fruity hybrids",
+    "therapeutic": "Stress relief, mild anxiety reduction, general relaxation, appetite stimulation, minor pain management, mood elevation",
+    "negative": "Dry mouth, dry eyes, potential drowsiness at higher doses, overconsumption risk for new users given 10mg per gummy potency, delayed onset possible (30–90 min) — do not redose too quickly",
+    "aroma": "Because this is a full-spectrum live rosin edible, expect subtle but authentic notes of sweet mixed berries — blueberry, raspberry, and strawberry — underscored by faint earthy, floral cannabis undertones preserved from the fresh-frozen extraction process. The aroma is more candy-forward than raw cannabis but retains a natural, slightly herbal finish.",
+    "misc": "These are 10mg THC gummies made with live rosin — a premium extraction method using ice water hash pressed into rosin, preserving a broader terpene and cannabinoid profile than distillate-based edibles, delivering a more nuanced 'full spectrum' effect. Beginners should start with half a gummy (5mg) and wait at least 90 minutes before considering more. Best suited for evening or relaxed social use given the hybrid profile and rosin-based full-spectrum entourage effect.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 5,
+      "lift_up": 5,
+      "get_creative": 4,
+      "get_social": 5,
+      "pain_body": 4,
+      "just_happy": 6,
+      "aphrodisiac": 4
+    }
+  },
+  "sw668934": {
+    "lineage": "Live Rosin Gummy — strain-specific genetics not disclosed; product is made from whole-plant fresh-frozen cannabis extracted via ice water hash (bubble hash), then cold-pressed into full-spectrum live rosin and decarboxylated for oral bioavailability",
+    "therapeutic": "Stress relief, mild anxiety reduction, general relaxation, mood elevation, mild pain management, appetite stimulation",
+    "negative": "Delayed onset possible (30–90 min for edibles); overconsumption risk if redosing too early; dry mouth, dry eyes, sedation at higher doses, heightened anxiety or paranoia in THC-sensitive individuals, impaired motor coordination",
+    "aroma": "True to its name, this gummy delivers a bright, candy-forward blue raspberry aroma with sweet-tart fruit notes and a subtle berry-candy sweetness. The live rosin base may contribute a faint earthy, floral undertone beneath the dominant artificial raspberry profile.",
+    "misc": "Each gummy contains 10mg THC derived from full-spectrum live rosin, making this a relatively approachable dose for experienced consumers and a reasonable starting point for those with moderate tolerance — beginners should start with half a gummy (5mg). The live rosin extraction preserves a broader cannabinoid and terpene profile compared to distillate-based gummies, potentially enhancing the entourage effect for a more nuanced, whole-plant experience. Note: the listed THC percentage of 321.7% appears to be a data entry error — actual THC content is 10mg per gummy / 100mg per package as stated on the label.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 5,
+      "lift_up": 5,
+      "get_creative": 4,
+      "get_social": 5,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
+  },
+  "sw668936": {
+    "lineage": "Live Rosin Gummy — Full-spectrum extract derived from fresh-frozen Watermelon cannabis biomass, processed via ice water extraction (bubble hash) then cold-pressed into rosin and decarboxylated; specific genetic lineage of the Watermelon cultivar likely traces to Watermelon Zkittlez or classic Watermelon (indica-leaning hybrid), exact breeder unconfirmed",
+    "therapeutic": "Stress relief, mild anxiety reduction, appetite stimulation, general relaxation, mild pain management, mood elevation",
+    "negative": "Delayed onset typical of edibles (30–90 minutes); overconsumption risk if redosing too early; dry mouth, dry eyes, sedation at higher doses, potential anxiety or paranoia in THC-sensitive individuals; note — listed THC of 309.5% appears to be a data entry error, actual product is 10mg THC per gummy / 100mg per package",
+    "aroma": "True to its name, this live rosin expression carries sweet, juicy watermelon candy notes with a fresh, slightly floral undertone derived from the full-spectrum terpene profile preserved through the fresh-frozen extraction process. Subtle earthy and herbal base notes round out the aroma, adding depth beyond simple fruit sweetness.",
+    "misc": "Shenanigans' Watermelon Live Rosin Gummies are a step above standard distillate edibles, utilizing whole-plant fresh-frozen live rosin to deliver a richer entourage effect with preserved cannabinoids and terpenes. Each gummy contains 10mg THC, making them well-suited for both beginners (start with half a gummy) and experienced consumers looking for precise dosing. Best consumed in a relaxed evening setting; allow at least 60–90 minutes before considering an additional dose.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 6,
+      "lift_up": 4,
+      "get_creative": 3,
+      "get_social": 4,
+      "pain_body": 6,
+      "just_happy": 5,
+      "aphrodisiac": 3
+    }
   }
 }
