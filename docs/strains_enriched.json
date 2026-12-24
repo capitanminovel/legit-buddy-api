@@ -6322,5 +6322,39 @@
       "just_happy": 5,
       "aphrodisiac": 6
     }
+  },
+  "sw627911": {
+    "lineage": "Strawberries & Cream x Lemon Tree (Float / Mike's line; Strawberries & Cream is itself a cross of The White x Strawberry Cough, while Lemon Tree was bred by Alien Labs from Lemon Skunk x Sour Diesel genetics)",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, social anxiety, mild depression, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, mild paranoia or racing thoughts at higher doses (sativa-leaning sensitivity), potential headache with overconsumption, not ideal for those prone to anxiety",
+    "aroma": "An inviting bouquet of ripe, sun-warmed strawberries and freshly squeezed lemon zest opens first, followed by a smooth undercurrent of sweet cream and vanilla with a faint earthy spice finish that keeps it grounded and complex.",
+    "misc": "Float's Mike's Strawberry Lemonade sits at a moderate 17.7% THC, making it approachable for intermediate consumers while still delivering a noticeable sativa-leaning euphoria ideal for daytime and social settings. Buds typically present with a dense-yet-airy hybrid structure, vivid green coloring with amber pistils, and a generous trichome coating that reflects the creamy, resinous heritage of Strawberries & Cream. This strain is best enjoyed in the morning or afternoon for creative pursuits, social gatherings, or outdoor activities, and the rich terpene profile — especially the limonene and terpinolene — reinforces its uplifting, giggly character.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 4,
+      "lift_up": 8,
+      "get_creative": 7,
+      "get_social": 7,
+      "pain_body": 6,
+      "just_happy": 7,
+      "aphrodisiac": 6
+    }
+  },
+  "sw680845": {
+    "lineage": "Likely Tropical Punch (indica-leaning phenotype) derived from Punch Breath x Tropicana Cookies lineage, or potentially a proprietary blend; exact breeder undisclosed for Holiday brand's vape formulation",
+    "therapeutic": "Stress relief, mood elevation, mild anxiety reduction, fatigue, creative blocks, mild pain management",
+    "negative": "Dry mouth, dry eyes, potential anxiety or paranoia at high doses due to 84% THC concentration, dizziness for low-tolerance users, mild headache possible",
+    "aroma": "A vibrant burst of sun-ripened tropical fruits — think mango, guava, and pineapple layered over a sweet citrus undercurrent with a faint earthy candy finish. The nose is juicy and candy-forward, reminiscent of a tropical fruit punch bowl on a warm summer day.",
+    "misc": "Holiday is a California-based cannabis brand known for accessible, terpene-rich vape products; at 84% THC, this concentrate is best suited for experienced consumers and not recommended for beginners. As a hybrid, Tropical Punch tends to deliver an uplifting cerebral onset that mellows into relaxed body ease, making it ideal for afternoon or early evening use. Consumers should start with 1-2 short puffs and titrate slowly given the high THC potency.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 5,
+      "lift_up": 7,
+      "get_creative": 6,
+      "get_social": 7,
+      "pain_body": 4,
+      "just_happy": 7,
+      "aphrodisiac": 5
+    }
   }
 }
