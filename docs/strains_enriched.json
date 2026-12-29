@@ -6526,5 +6526,39 @@
       "just_happy": 6,
       "aphrodisiac": 6
     }
+  },
+  "sw683152": {
+    "lineage": "Durban Poison x AVL (Appalachian Valley Landrace or regional cut); specific breeder attribution not widely documented, likely developed or selected by Campfire Cannabis or a regional cultivator working with sativa-dominant landrace genetics",
+    "therapeutic": "Fatigue, depression, stress, ADD/ADHD symptom management, mild anxiety relief, creative blocks, mood elevation",
+    "negative": "Dry mouth, dry eyes, potential anxiety or paranoia at higher doses in THC-sensitive users, possible racing thoughts due to sativa dominance — not recommended for evening use or those prone to overstimulation",
+    "aroma": "Sharp and electric, the nose opens with bright lemon zest and fresh lime rind layered over a gassy, fuel-driven backbone, finishing with a sweet herbal earthiness reminiscent of fresh-cut herbs in morning air. Terpinolene's presence elevates the citrus brightness while ocimene adds a faintly floral, almost tropical lift that keeps the profile vibrant and complex.",
+    "misc": "Terp Poison at 20.4% THC sits in a solid mid-to-upper range for sativa hybrids, well-suited for daytime and social use without overwhelming sedation. Dense sage-green buds with heavy resin coating reflect the strong terpene expression inherited from Durban Poison, a legendary South African landrace known for its energetic, focused highs. Best consumed in the morning or early afternoon for productivity sessions, creative work, or active social settings — novice users should start slow given its clear-headed potency and terpinolene-forward stimulation.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 5,
+      "lift_up": 3,
+      "get_creative": 2,
+      "get_social": 2,
+      "pain_body": 6,
+      "just_happy": 4,
+      "aphrodisiac": 4
+    }
+  },
+  "sw683122": {
+    "lineage": "East Coast Sour Diesel x Tangie (DNA Genetics / Crockett Family Farms collaboration; Tangie itself is a cross of California Orange x Skunk-1)",
+    "therapeutic": "Depression, fatigue, stress, ADD/ADHD, mild anxiety, creative blocks, mood disorders",
+    "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at high doses, dizziness, increased heart rate — use caution if sensitive to high-THC sativa-dominant products",
+    "aroma": "An electrifying burst of tangy citrus peel and ripe mandarin orange leads the nose, followed by a sharp, fuel-laced diesel undercurrent and a subtle herbal earthiness that keeps the sweetness grounded and complex.",
+    "misc": "Sour Tangie was popularized by DNA Genetics and has become a staple sativa-leaning hybrid known for its uplifting, cerebral effects ideal for daytime use. At 83.7% THC in this vape concentrate form, this is significantly more potent than flower (typically 18–26% THC), making it best suited for experienced consumers who should start with 1–2 short puffs and assess tolerance before redosing. The dominant terpene trio of Myrcene, Limonene, and Caryophyllene supports mood elevation, stress relief, and anti-inflammatory effects, making this an excellent choice for creative work, social settings, or active daytime activities.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 3,
+      "get_social": 5,
+      "pain_body": 6,
+      "just_happy": 5,
+      "aphrodisiac": 5
+    }
   }
 }
