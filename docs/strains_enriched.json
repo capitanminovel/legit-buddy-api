@@ -6560,5 +6560,73 @@
       "just_happy": 5,
       "aphrodisiac": 5
     }
+  },
+  "sw674851": {
+    "lineage": "Key Lime Pie x unknown hybrid (likely phenotype derived from Key Lime Pie: Girl Scout Cookies x Tahoe OG Kush)",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, mild pain management, appetite stimulation, fatigue",
+    "negative": "Dry mouth, dry eyes, possible paranoia at high doses due to elevated THC (81.1%), dizziness in low-tolerance users, mild headache",
+    "aroma": "A bright, citrus-forward burst of tart lime zest and sweet tropical fruit, undercut by creamy vanilla cookie dough and a subtle earthy pine finish. The profile is refreshing and dessert-like, evoking fresh-squeezed Key lime juice over a buttery graham cracker crust.",
+    "misc": "Key Lime High is a balanced hybrid distillate from Smiile, delivering a smooth blend of cerebral uplift and body relaxation suited for afternoon or early evening use. With 81.1% THC, this distillate is best suited for experienced consumers; beginners should take 1-2 puffs and wait to assess tolerance. Smiile's distillate line is known for clean oil production and consistent terpene-forward profiles, making this a reliable choice for those seeking a flavorful, functional hybrid vape experience.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 5,
+      "lift_up": 6,
+      "get_creative": 5,
+      "get_social": 6,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 4
+    }
+  },
+  "sw674852": {
+    "lineage": "Strawberry Fields x Haze (attributed to Kyle Kushman, popularized through Hemptown USA breeding program)",
+    "therapeutic": "Stress relief, anxiety reduction, depression, fatigue, mild pain, focus issues, social anxiety",
+    "negative": "Dry mouth, dry eyes, occasional paranoia at high doses, mild dizziness, headache with overconsumption — high 84.2% THC distillate warrants cautious dosing for new or low-tolerance users",
+    "aroma": "A burst of fresh, sun-ripened strawberries leads the nose with a sweet, candy-like brightness layered over an earthy, slightly floral Haze undertone. The exhale carries a smooth, berry-tinged sweetness that lingers pleasantly on the palate.",
+    "misc": "Strawberry Cough is one of the most iconic sativa-leaning hybrids in cannabis culture, famously known for inducing coughing fits alongside its uplifting, euphoric effects. As a distillate vape from Smiile, the natural terpene profile may be supplemented or reintroduced post-distillation, so flavor expression can vary from the flower form. Best used during daytime or early evening for creative tasks, social settings, or combating mental fatigue — the high THC concentration (84.2%) makes this product most suitable for experienced consumers.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "anxiety_relief": 6,
+      "lift_up": 7,
+      "get_creative": 6,
+      "get_social": 7,
+      "pain_body": 3,
+      "just_happy": 6,
+      "aphrodisiac": 4
+    }
+  },
+  "sw674853": {
+    "lineage": "Likely derived from Pina Colada phenotype selections, possibly crossing Dancehall x Exodus Cheese or related tropical hybrid genetics; some versions trace to DJ Short Blueberry x Hawaiian crosses. Exact breeder lineage for this distillate expression is unconfirmed, but the tropical terpene profile is consistent with Caribbean sativa-leaning hybrid ancestry.",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, mild pain management, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, possible mild paranoia at high doses due to elevated THC (77.9%), dizziness for low-tolerance users, mild headache if over-consumed",
+    "aroma": "A vibrant and sun-drenched bouquet of fresh pineapple and citrus zest layered over a sweet, creamy tropical base with subtle earthy pine undertones. A faint spicy kick from caryophyllene adds complexity and warmth to what is otherwise a bright, fruit-forward sensory experience.",
+    "misc": "This is a distillate-based vape product by Smiile, meaning the terpene profile has been reintroduced post-extraction to replicate the Pina Colada strain's signature tropical character. At 77.9% THC, this is best suited for intermediate to experienced consumers — newcomers should take 1-2 puffs and wait before redosing. Ideal for daytime or early evening social use given the uplifting limonene and terpinolene dominance balanced by the relaxing influence of myrcene and caryophyllene.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 6,
+      "get_social": 7,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 6
+    }
+  },
+  "sw674854": {
+    "lineage": "Likely a flavor-inspired blend or proprietary hybrid; 'White Peach' is a terpene/flavor profile designation commonly used in distillate vape products rather than a documented genetic strain. May draw inspiration from White strains (The White, White Widow) crossed with fruity cultivars, but no confirmed verified lineage exists for this specific product name.",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, mild pain management",
+    "negative": "Dry mouth, dry eyes, possible dizziness or headache at high doses (especially given 85.4% THC distillate potency), potential anxiety or paranoia in THC-sensitive users, tolerance buildup with frequent use",
+    "aroma": "True to its name, White Peach delivers a sweet, sun-ripened peach aroma with delicate floral undertones and a clean, slightly creamy finish. As a distillate, natural terpenes may be reintroduced, lending a fresh stone-fruit brightness with subtle white tea-like softness.",
+    "misc": "Produced by Smiile, this 1g distillate vape sits at a potent 85.4% THC, making it best suited for experienced consumers rather than beginners. Distillate-based vapes are highly refined and stripped of raw plant compounds, so the flavor and effects rely heavily on added terpene blends. Best used in the late afternoon or evening for relaxed, euphoric unwinding; newcomers should start with 1-2 short puffs and wait several minutes before redosing.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "anxiety_relief": 5,
+      "lift_up": 5,
+      "get_creative": 4,
+      "get_social": 5,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   }
 }
