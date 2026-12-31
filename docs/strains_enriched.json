@@ -6832,5 +6832,39 @@
       "just_happy": 7,
       "aphrodisiac": 6
     }
+  },
+  "sw674855": {
+    "lineage": "Watermelon Zkittlez is typically a cross of Watermelon and Zkittlez, with Zkittlez itself being a descendant of Grape Ape x Grapefruit; exact breeder for this specific phenotype is unconfirmed, though Dying Breed Seeds and 3rd Gen Family are commonly associated with Zkittlez genetics",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, appetite stimulation, mood elevation, fatigue",
+    "negative": "Dry mouth, dry eyes, possible dizziness or paranoia at high THC concentrations (78.5%), couch-lock with heavy use, not recommended for THC-sensitive users or beginners",
+    "aroma": "An intensely sweet and fruity bouquet dominates, bursting with ripe watermelon candy and tropical citrus notes layered over a subtle earthy berry undertone. The sweetness is reminiscent of a fresh-cut watermelon rind with a sugary confectionary finish that lingers pleasantly.",
+    "misc": "As a distillate vape at 78.5% THC, Watermelon Z delivers potent, fast-acting effects typical of a balanced hybrid — expect an initial cerebral uplift followed by a relaxing body warmth. Distillate products are generally stripped of native terpenes during processing, meaning flavors are likely reintroduced artificially, which may affect the entourage effect compared to live resin or full-spectrum options. Best suited for experienced consumers seeking evening or late-afternoon use; start with 1-2 short puffs and wait several minutes before redosing.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "anxiety_relief": 6,
+      "lift_up": 6,
+      "get_creative": 4,
+      "get_social": 6,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
+  },
+  "sw684667": {
+    "lineage": "Blueberry (DJ Short) x Haze (unknown Haze hybrid) — original Blue Dream lineage popularized in California's Bay Area, widely attributed to Santa Cruz breeders in the mid-2000s",
+    "therapeutic": "Stress relief, depression, anxiety, mild pain, fatigue, headaches, appetite stimulation, creative blocks",
+    "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at high doses, dizziness in novice users — the 85.4% THC distillate potency warrants cautious dosing, especially for low-tolerance consumers",
+    "aroma": "A lush wave of sweet blueberry and ripe berry fruit opens first, layered beneath a creamy vanilla softness and subtle earthy pine from the Haze heritage. Floral and herbal undertones courtesy of linalool and bisabolol add a gentle complexity that keeps the nose engaged.",
+    "misc": "Blue Dream is arguably the most iconic California sativa-leaning hybrid of the modern era, dominating dispensary shelves throughout the 2010s and earning consistent recognition in High Times Cannabis Cup competitions. In raw flower form, typical THC ranges from 17–24%, making this 85.4% distillate a highly concentrated rendition best suited for experienced consumers seeking daytime euphoria without heavy sedation. As a vape distillate, the terpene blend has been reintroduced post-extraction, so users should expect a smoother but slightly less complex flavor profile than live resin equivalents — ideal for creative afternoons, social settings, or gentle mood elevation.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "anxiety_relief": 4,
+      "lift_up": 3,
+      "get_creative": 5,
+      "get_social": 2,
+      "pain_body": 6,
+      "just_happy": 4,
+      "aphrodisiac": 5
+    }
   }
 }
